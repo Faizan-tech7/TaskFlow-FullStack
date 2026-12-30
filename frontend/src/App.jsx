@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 
-const API_URL = "http://127.0.0.1:8000";
+// Deployed FastAPI backend
+const API_URL = "https://taskflow-fullstack-n12b.onrender.com";
 
 function App() {
   const [task, setTask] = useState("");
@@ -111,7 +112,7 @@ function App() {
     }
   };
 
-  // Complete task
+  // Complete or undo task
   const completeTask = async (item) => {
     setError("");
 
